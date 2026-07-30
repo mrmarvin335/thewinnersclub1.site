@@ -1,0 +1,142 @@
+# thewinnersclub1header {
+    background: transparent;
+    color: green;
+    padding: 20px;
+    text-align: center;
+}
+
+
+/* ===== NAVIGATION ===== */
+
+nav a {
+    color: blue;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+
+/* ===== WEBSITE SECTIONS ===== */
+
+section {
+    text-align: center;
+    padding: 10px;
+    background: transparent;
+}
+
+
+/* ===== INPUTS AND SELECT ===== */
+
+input,
+select {
+    width: 20%;
+    padding: 22px;
+    margin: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+
+/* ===== BUTTONS ===== */
+
+button {
+    background: green;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bolder;
+    
+    {
+    background:#111;
+    color:blue;
+    text-align:center;
+    padding:40px 20px;
+    margin-top:50px;
+}
+
+.green-box{
+    background:#25D366;
+    color:#fff;
+    width:90%;
+    max-width:700px;
+    margin:30px auto;
+    padding:35px 20px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.green-box h2{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.green-box p{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+.white-btn{
+    display:inline-block;
+    background:#fff;
+    color:#25D366;
+    padding:15px 35px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.white-btn:hover{
+    background:#f5f5f5;
+}
+/* Floating WhatsApp button */
+.whatsapp-float {
+  position: fixed;
+  right: 20px;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0));
+  width: 62px;
+  height: 62px;
+  background: #25D366;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  z-index: 9999;
+  transition: transform .18s ease, box-shadow .18s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* subtle hover/focus effects */
+.whatsapp-float:hover,
+.whatsapp-float:focus {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(0,0,0,0.28);
+  outline: none;
+}
+
+/* size of the SVG icon inside the button */
+.whatsapp-float svg {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+/* faint pulse using animated box-shadow */
+@keyframes whatsapp-pulse {
+  0% { box-shadow: 0 8px 20px rgba(0,0,0,0.25), 0 0 0 0 rgba(37,211,102,0.45); }
+  70% { box-shadow: 0 8px 20px rgba(0,0,0,0.25), 0 0 0 18px rgba(37,211,102,0); }
+  100% { box-shadow: 0 8px 20px rgba(0,0,0,0.25), 0 0 0 0 rgba(37,211,102,0); }
+}
+.whatsapp-float {
+  animation: whatsapp-pulse 2.8s infinite;
+}
+
+/* hide while printing */
+@media print {
+  .whatsapp-float { display: none; }
+}.site
